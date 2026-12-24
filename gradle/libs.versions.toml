@@ -6,7 +6,7 @@ serialization = "1.13.0"
 junit = "6.1.3"
 ktlint-tool = "1.8.0"
 ktlint-plugin = "15.0.1"
-protobuf-java = "4.37.0"
+protobuf-java = "4.37.1"
 protobuf-plugin = "0.10.1"
 
 # Android-only versions. Not resolvable without an Android SDK + dl.google.com access.
@@ -14,14 +14,14 @@ protobuf-plugin = "0.10.1"
 # at the time of the bump, not versions that are known to build (ADR-0009). mediapipe stays on
 # the 0.10.x line on purpose; 1.0.0 is a major release nobody here can compile against.
 agp = "9.5.3"
-androidx-core = "1.19.1"
+androidx-core = "1.20.0"
 androidx-lifecycle = "2.11.0"
 androidx-activity = "1.13.0"
 compose-bom = "2026.12.00"
 camerax = "1.7.0"
 mediapipe = "0.10.35"
 room = "2.8.5"
-zxing = "3.5.4"
+zxing = "3.6.0"
 
 [libraries]
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
@@ -62,4 +62,4 @@ ktlint = { id = "org.jlleitschuh.gradle.ktlint", version.ref = "ktlint-plugin" }
 protobuf = { id = "com.google.protobuf", version.ref = "protobuf-plugin" }
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
-ksp = { id = "com.google.devtools.ksp", version = "2.3.15" }
+ksp = { id = "com.google.devtools.ksp", version = "2.3.16" }
